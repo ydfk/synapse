@@ -1,0 +1,17 @@
+app:
+  allowed_origins: ["http://127.0.0.1:20000", "http://localhost:20000"]
+  port: "21000"
+  env: "development"
+jwt:
+  secret: "123456789" # 生产环境请通过本地覆盖配置替换
+  expiration: 604800 # token有效期7天（秒）
+database:
+  driver: "sqlite"
+  path: "data/db.sqlite"
+  dsn: ""
+
+study:
+  timezone: Asia/Shanghai
+ai:
+  allowed_base_urls: ["https://api.openai.com/v1"]
+  master_key: ""

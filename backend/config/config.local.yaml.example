@@ -1,0 +1,17 @@
+app:
+  allowed_origins: ["http://127.0.0.1:20000", "http://localhost:20000"]
+  port: "21000"
+
+jwt:
+  secret: "replace-with-your-local-secret"
+
+database:
+  driver: "postgres"
+  path: ""
+  dsn: "host=127.0.0.1 user=postgres password=postgres dbname=go_fiber_starter port=5432 sslmode=disable TimeZone=Asia/Shanghai"
+
+study:
+  timezone: Asia/Shanghai
+ai:
+  allowed_base_urls: ["https://api.openai.com/v1"]
+  master_key: ""
